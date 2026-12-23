@@ -51,7 +51,7 @@ The analysis is conducted on a dataset containing **8,950 customer records and 1
 ```text
 Credit-Card-Customer-Segmentation/
 │
-├── Project_2.ipynb
+├── Credit-Card-Customer-Segmentation.ipynb
 └── README.md
 ```
 
